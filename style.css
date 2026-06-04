@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+font-family: 'Montserrat', sans-serif;
+}
+
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+font-family: 'Montserrat', sans-serif;
+    color:white;
+
+    /* 🎨 Dégradé élégant */
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #334155);
+}
+
+/* HEADER */
+header{
+    height:100vh;
+    background:url("images/pub.jpg") center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+header h1{
+    font-size:80px;
+    background:rgba(0,0,0,0.5);
+    padding:10px 20px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+    background:rgba(0,0,0,0.5);
+    padding:10px 15px;
+}
+
+section{
+    padding:60px 10%;
+    margin:40px auto;
+    max-width:1200px;
+
+    background: rgba(255,255,255,0.08);
+    border-radius:15px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+/* IMAGES */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* TEXT */
+.text{
+    text-align:center;
+    font-size:18px;
+    line-height:1.6;
+    max-width:900px;
+    margin:auto;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:black;
+}
+
+header{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Vidéo en fond */
+.bg-video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+}
+
+/* Overlay pour lisibilité */
+.overlay{
+    position:relative;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    /* background:rgba(0,0,0,0.4); */
+}
+
+.overlay h1{
+    font-size:80px;
+    font-family:'Playfair Display', serif;
+}
+
+.overlay p{
+    font-size:22px;
+}
+.block{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    padding:60px 10%;
+}
+
+/* GAUCHE : images */
+.images{
+    width:50%;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.images img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.images img:hover{
+    transform:scale(1.05);
+}
+
+/* DROITE : bulle de texte */
+.bubble{
+    width:45%;
+    background:rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:20px;
+    backdrop-filter: blur(8px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.bubble h2{
+    margin-bottom:15px;
+    font-family:'Playfair Display', serif;
+}
+
+.bubble p{
+    line-height:1.6;
+}
